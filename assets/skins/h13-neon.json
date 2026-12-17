@@ -1,0 +1,69 @@
+{
+  "radius": 22,
+  "textOnDark": true,
+  "stateColors": "home-assistant",
+  "colors": {
+    "background": "#06080f",
+    "card": "#121621",
+    "border": "#1f2636",
+    "box": "#1a2030",
+    "text": "#eff1fd",
+    "muted": "#8c94a9",
+    "primary": "#20e4ff",
+    "fill": "#20e4ff33",
+    "inactive": "#888fa1",
+    "dialog": "#0c101a"
+  },
+  "controls": {
+    "roundness": 0.5,
+    "maxRadius": 28,
+    "rim": "#2a3548",
+    "rimWidth": 1
+  },
+  "material": {
+    "shape": {
+      "squircle": true
+    },
+    "fill": "#121621",
+    "border": {
+      "width": 1.0,
+      "color": "#1f2636"
+    },
+    "on": {
+      "fill": "#111622",
+      "border": {
+        "width": 1.0,
+        "color": "#263147"
+      },
+      "shadows": [
+        {
+          "color": "#00000059",
+          "blur": 14,
+          "offset": [0, 4]
+        }
+      ]
+    },
+    "pressed": {
+      "opacity": 0.86
+    },
+    "unavailable": {
+      "opacity": 0.45
+    }
+  },
+  "background": {
+    "gradient": {
+      "type": "linear",
+      "begin": "top",
+      "end": "bottom",
+      "colors": [
+        "#070d16",
+        "#06080f",
+        "#05070c"
+      ]
+    }
+  },
+  "cards": {
+    "tile": "cards/h13-tile.json",
+    "button": "cards/h13-button.json"
+  }
+}

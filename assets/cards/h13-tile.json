@@ -1,0 +1,103 @@
+{
+  "type": "stack",
+  "children": [
+    {
+      "type": "box",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "radius": "=size.radius",
+      "fill": {
+        "gradient": {
+          "type": "linear",
+          "begin": "top-left",
+          "end": "bottom-right",
+          "colors": [
+            "=card.active ? alpha(card.color ?? skin.primary, 0.16) : '#00000000'",
+            "#00000000"
+          ],
+          "stops": [0, 0.65]
+        }
+      },
+      "border": "=card.active ? alpha(card.color ?? skin.primary, 0.65) : null",
+      "border_width": 1.2,
+      "animate": 250
+    },
+    {
+      "type": "progress",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "visible": "=card.active && (card.level ?? 0) > 0 && (card.level ?? 0) < 1",
+      "value": "=card.level ?? 0",
+      "color": "=alpha(card.color ?? skin.primary, 0.12)",
+      "track": "#00000000",
+      "radius": 0,
+      "animate": 300
+    },
+    {
+      "type": "box",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "padding": [0, 14],
+      "child": {
+        "type": "row",
+        "fill": true,
+        "gap": 12,
+        "align": "center",
+        "children": [
+          {
+            "type": "box",
+            "width": "=size.disc",
+            "height": "=size.disc",
+            "radius": "=size.disc / 2",
+            "fill": "=card.active ? alpha(card.color ?? skin.primary, 0.22) : skin.box",
+            "align": "center",
+            "animate": 250,
+            "child": {
+              "type": "icon",
+              "icon": "=card.icon",
+              "size": "=size.disc * 0.56",
+              "color": "=card.active ? (card.color ?? skin.primary) : skin.inactive"
+            }
+          },
+          {
+            "type": "column",
+            "flex": 1,
+            "align": "start",
+            "justify": "center",
+            "gap": 2,
+            "children": [
+              {
+                "type": "text",
+                "text": "=card.name",
+                "size": "=size.name",
+                "weight": "medium",
+                "color": "skin.text",
+                "max_lines": 1
+              },
+              {
+                "type": "text",
+                "text": "=card.state",
+                "size": "=size.state",
+                "color": "skin.muted",
+                "max_lines": 1,
+                "visible": "=!config.hide_state"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
+}
