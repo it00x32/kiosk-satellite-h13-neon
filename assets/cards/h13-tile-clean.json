@@ -75,7 +75,7 @@
               "type": "icon",
               "icon": "=card.icon",
               "size": "=size.disc * 0.56",
-              "color": "=card.active ? (card.color ?? skin.primary) : skin.inactive"
+              "color": "=card.active ? (card.color ?? skin.primary) : '#888fa1'"
             }
           },
           {
@@ -90,14 +90,14 @@
                 "text": "=card.name",
                 "size": "=size.name",
                 "weight": "medium",
-                "color": "skin.text",
+                "color": "#eff1fd",
                 "max_lines": 1
               },
               {
                 "type": "text",
                 "text": "=card.state",
                 "size": "=size.state",
-                "color": "skin.muted",
+                "color": "#8c94a9",
                 "max_lines": 1,
                 "visible": "=!config.hide_state"
               }
