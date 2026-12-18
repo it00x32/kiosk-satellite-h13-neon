@@ -104,6 +104,11 @@ def main() -> None:
                     f"Missing card template {card_key} referenced by {skin['key']}.{card_type}"
                 )
 
+    for card in manifest.get("dashboard", {}).get("cards", []):
+        card_key = "assets/" + card["template"]
+        if card_key not in asset_map:
+            raise SystemExit(f"Missing card template: {card_key}")
+
     license_bytes = (plugin / "LICENSE").read_bytes()
     out = plugin / "dist"
     out.mkdir(exist_ok=True)
