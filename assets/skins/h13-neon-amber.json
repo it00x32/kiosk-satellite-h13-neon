@@ -79,6 +79,7 @@
     }
   },
   "cards": {
-    "tile": "cards/h13-tile-clean.json"
+    "tile": "cards/h13-tile-clean.json",
+    "separator": "cards/h13-separator.json"
   }
 }

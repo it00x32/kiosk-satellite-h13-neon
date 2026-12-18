@@ -3,7 +3,7 @@
   "apiVersion": 1,
   "id": "h13-neon",
   "name": "H13 Neon",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "minAndroidSdk": 24,
   "minAppVersion": "2026.12.3",
   "description": "Deep dark navy native dashboard skins inspired by H13 Neon: crisp thin active borders, subtle corner sheen, no blurry text, and smooth performance on wall tablets. Includes dynamic per-entity coloring plus full Cyan and Amber outer-glow variants.",

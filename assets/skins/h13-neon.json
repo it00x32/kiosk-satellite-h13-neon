@@ -80,6 +80,7 @@
   },
   "cards": {
     "tile": "cards/h13-tile.json",
-    "button": "cards/h13-button.json"
+    "button": "cards/h13-button.json",
+    "separator": "cards/h13-separator.json"
   }
 }
