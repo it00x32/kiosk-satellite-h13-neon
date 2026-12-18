@@ -15,49 +15,49 @@
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 5,
-          "y": 5,
-          "w": "=box.w - 10",
-          "h": "=box.h - 10",
-          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
-          "stroke": "=alpha(card.color ?? skin.primary, 0.36)",
-          "width": 3.2,
-          "blur": 4.8
+          "x": 3,
+          "y": 3,
+          "w": "=box.w - 6",
+          "h": "=box.h - 6",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.4)",
+          "width": 2.6,
+          "blur": 3.5
         },
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 5,
-          "y": 5,
-          "w": "=box.w - 10",
-          "h": "=box.h - 10",
-          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
-          "stroke": "=alpha(card.color ?? skin.primary, 0.32)",
-          "width": 1.8,
-          "blur": 2.4
+          "x": 3,
+          "y": 3,
+          "w": "=box.w - 6",
+          "h": "=box.h - 6",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.34)",
+          "width": 1.5,
+          "blur": 1.8
         },
         {
           "type": "rect",
-          "x": 5,
-          "y": 5,
-          "w": "=box.w - 10",
-          "h": "=box.h - 10",
-          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+          "x": 3,
+          "y": 3,
+          "w": "=box.w - 6",
+          "h": "=box.h - 6",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)",
           "fill": "#121621"
         },
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 5,
-          "y": 5,
-          "w": "=box.w - 10",
-          "h": "=box.h - 10",
-          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+          "x": 3,
+          "y": 3,
+          "w": "=box.w - 6",
+          "h": "=box.h - 6",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)",
           "fill": {
             "gradient": {
               "type": "linear",
-              "x1": 5,
-              "y1": 5,
+              "x1": 3,
+              "y1": 3,
               "x2": "=box.w * 0.65",
               "y2": "=box.h",
               "colors": [
@@ -71,33 +71,33 @@
           "type": "group",
           "visible": "=card.active",
           "clip": {
-            "x": 5,
-            "y": 5,
-            "w": "=box.w - 10",
-            "h": "=box.h - 10",
-            "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)"
+            "x": 3,
+            "y": 3,
+            "w": "=box.w - 6",
+            "h": "=box.h - 6",
+            "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)"
           },
           "ops": [
             {
               "type": "rect",
-              "x": 5,
-              "y": 5,
-              "w": "=box.w - 10",
-              "h": "=box.h - 10",
-              "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
-              "stroke": "=alpha(card.color ?? skin.primary, 0.35)",
+              "x": 3,
+              "y": 3,
+              "w": "=box.w - 6",
+              "h": "=box.h - 6",
+              "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)",
+              "stroke": "=alpha(card.color ?? skin.primary, 0.38)",
               "width": 2.2,
-              "blur": 8
+              "blur": 7
             }
           ]
         },
         {
           "type": "rect",
-          "x": 5,
-          "y": 5,
-          "w": "=box.w - 10",
-          "h": "=box.h - 10",
-          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+          "x": 3,
+          "y": 3,
+          "w": "=box.w - 6",
+          "h": "=box.h - 6",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 3)",
           "stroke": "=card.active ? alpha(card.color ?? skin.primary, 0.72) : '#1f2636'",
           "width": "=card.active ? 1.2 : 1.0"
         }
@@ -106,10 +106,10 @@
     {
       "type": "box",
       "position": {
-        "left": 5,
-        "top": 5,
-        "right": 5,
-        "bottom": 5
+        "left": 3,
+        "top": 3,
+        "right": 3,
+        "bottom": 3
       },
       "radius": "=size.radius - 2",
       "clip": true,
@@ -126,30 +126,30 @@
     {
       "type": "box",
       "position": {
-        "left": 5,
-        "top": 5,
-        "right": 5,
-        "bottom": 5
+        "left": 3,
+        "top": 3,
+        "right": 3,
+        "bottom": 3
       },
       "padding": [0, 12],
       "child": {
         "type": "row",
         "fill": true,
-        "gap": 12,
+        "gap": 10,
         "align": "center",
         "children": [
           {
             "type": "box",
-            "width": "=size.disc * 0.9",
-            "height": "=size.disc * 0.9",
-            "radius": "=size.disc * 0.45",
+            "width": "=size.disc * 0.82",
+            "height": "=size.disc * 0.82",
+            "radius": "=size.disc * 0.41",
             "fill": "=card.active ? alpha(card.color ?? skin.primary, 0.22) : skin.box",
             "align": "center",
             "animate": 250,
             "child": {
               "type": "icon",
               "icon": "=card.icon",
-              "size": "=size.disc * 0.5",
+              "size": "=size.disc * 0.46",
               "color": "=card.active ? (card.color ?? skin.primary) : skin.inactive"
             }
           },

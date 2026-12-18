@@ -15,49 +15,49 @@
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 7,
-          "y": 7,
-          "w": "=box.w - 14",
-          "h": "=box.h - 14",
-          "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)",
-          "stroke": "=alpha(card.color ?? skin.primary, 0.36)",
-          "width": 3.5,
-          "blur": 6.5
+          "x": 4,
+          "y": 4,
+          "w": "=box.w - 8",
+          "h": "=box.h - 8",
+          "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.4)",
+          "width": 3.0,
+          "blur": 4.5
         },
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 7,
-          "y": 7,
-          "w": "=box.w - 14",
-          "h": "=box.h - 14",
-          "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)",
-          "stroke": "=alpha(card.color ?? skin.primary, 0.32)",
-          "width": 2.0,
-          "blur": 3.2
+          "x": 4,
+          "y": 4,
+          "w": "=box.w - 8",
+          "h": "=box.h - 8",
+          "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.34)",
+          "width": 1.6,
+          "blur": 2.2
         },
         {
           "type": "rect",
-          "x": 7,
-          "y": 7,
-          "w": "=box.w - 14",
-          "h": "=box.h - 14",
-          "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)",
+          "x": 4,
+          "y": 4,
+          "w": "=box.w - 8",
+          "h": "=box.h - 8",
+          "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)",
           "fill": "#121621"
         },
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 7,
-          "y": 7,
-          "w": "=box.w - 14",
-          "h": "=box.h - 14",
-          "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)",
+          "x": 4,
+          "y": 4,
+          "w": "=box.w - 8",
+          "h": "=box.h - 8",
+          "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)",
           "fill": {
             "gradient": {
               "type": "linear",
-              "x1": 7,
-              "y1": 7,
+              "x1": 4,
+              "y1": 4,
               "x2": "=box.w * 0.78",
               "y2": "=box.h * 0.78",
               "colors": [
@@ -71,76 +71,86 @@
           "type": "group",
           "visible": "=card.active",
           "clip": {
-            "x": 7,
-            "y": 7,
-            "w": "=box.w - 14",
-            "h": "=box.h - 14",
-            "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)"
+            "x": 4,
+            "y": 4,
+            "w": "=box.w - 8",
+            "h": "=box.h - 8",
+            "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)"
           },
           "ops": [
             {
               "type": "rect",
-              "x": 7,
-              "y": 7,
-              "w": "=box.w - 14",
-              "h": "=box.h - 14",
-              "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)",
-              "stroke": "=alpha(card.color ?? skin.primary, 0.35)",
+              "x": 4,
+              "y": 4,
+              "w": "=box.w - 8",
+              "h": "=box.h - 8",
+              "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)",
+              "stroke": "=alpha(card.color ?? skin.primary, 0.38)",
               "width": 2.2,
-              "blur": 9
+              "blur": 8
             }
           ]
         },
         {
           "type": "rect",
-          "x": 7,
-          "y": 7,
-          "w": "=box.w - 14",
-          "h": "=box.h - 14",
-          "r": "=min(size.radius - 3, min(box.w, box.h) / 2 - 7)",
+          "x": 4,
+          "y": 4,
+          "w": "=box.w - 8",
+          "h": "=box.h - 8",
+          "r": "=min(size.radius - 4, min(box.w, box.h) / 2 - 4)",
           "stroke": "=card.active ? alpha(card.color ?? skin.primary, 0.72) : '#1f2636'",
           "width": "=card.active ? 1.2 : 1.0"
         }
       ]
     },
     {
-      "type": "column",
-      "fill": true,
-      "justify": "center",
-      "align": "center",
-      "gap": 8,
-      "children": [
-        {
-          "type": "icon",
-          "icon": "=card.icon",
-          "size": "=size.disc * 1.05",
-          "color": "=card.active ? (card.color ?? skin.primary) : skin.inactive",
-          "visible": "=config.show_icon ?? true",
-          "spin": {
-            "speed": 240,
-            "while": "=card.active && entity.domain == 'fan'"
+      "type": "box",
+      "position": {
+        "left": 4,
+        "top": 4,
+        "right": 4,
+        "bottom": 4
+      },
+      "padding": [6, 6],
+      "child": {
+        "type": "column",
+        "fill": true,
+        "justify": "center",
+        "align": "center",
+        "gap": 4,
+        "children": [
+          {
+            "type": "icon",
+            "icon": "=card.icon",
+            "size": "=size.disc * 0.8",
+            "color": "=card.active ? (card.color ?? skin.primary) : skin.inactive",
+            "visible": "=config.show_icon ?? true",
+            "spin": {
+              "speed": 240,
+              "while": "=card.active && entity.domain == 'fan'"
+            }
+          },
+          {
+            "type": "text",
+            "text": "=card.name",
+            "size": "=size.name",
+            "weight": "medium",
+            "color": "skin.text",
+            "align": "center",
+            "max_lines": 1,
+            "visible": "=config.show_name ?? true"
+          },
+          {
+            "type": "text",
+            "text": "=card.state",
+            "size": "=size.state",
+            "color": "skin.muted",
+            "align": "center",
+            "max_lines": 1,
+            "visible": "=config.show_state ?? false"
           }
-        },
-        {
-          "type": "text",
-          "text": "=card.name",
-          "size": "=size.name",
-          "weight": "medium",
-          "color": "skin.text",
-          "align": "center",
-          "max_lines": 1,
-          "visible": "=config.show_name ?? true"
-        },
-        {
-          "type": "text",
-          "text": "=card.state",
-          "size": "=size.state",
-          "color": "skin.muted",
-          "align": "center",
-          "max_lines": 1,
-          "visible": "=config.show_state ?? false"
-        }
-      ]
+        ]
+      }
     }
   ]
 }
