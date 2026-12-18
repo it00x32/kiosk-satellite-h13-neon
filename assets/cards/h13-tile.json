@@ -15,53 +15,53 @@
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 1,
-          "y": 1,
-          "w": "=box.w - 2",
-          "h": "=box.h - 2",
-          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
-          "stroke": "=alpha(card.color ?? skin.primary, 0.45)",
-          "width": 3,
-          "blur": 14
+          "x": 5,
+          "y": 5,
+          "w": "=box.w - 10",
+          "h": "=box.h - 10",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.36)",
+          "width": 3.2,
+          "blur": 4.8
         },
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 1,
-          "y": 1,
-          "w": "=box.w - 2",
-          "h": "=box.h - 2",
-          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
-          "stroke": "=alpha(card.color ?? skin.primary, 0.85)",
+          "x": 5,
+          "y": 5,
+          "w": "=box.w - 10",
+          "h": "=box.h - 10",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.32)",
           "width": 1.8,
-          "blur": 6
+          "blur": 2.4
         },
         {
           "type": "rect",
-          "x": 1,
-          "y": 1,
-          "w": "=box.w - 2",
-          "h": "=box.h - 2",
-          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "x": 5,
+          "y": 5,
+          "w": "=box.w - 10",
+          "h": "=box.h - 10",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
           "fill": "#121621"
         },
         {
           "type": "rect",
           "visible": "=card.active",
-          "x": 1,
-          "y": 1,
-          "w": "=box.w - 2",
-          "h": "=box.h - 2",
-          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "x": 5,
+          "y": 5,
+          "w": "=box.w - 10",
+          "h": "=box.h - 10",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
           "fill": {
             "gradient": {
               "type": "linear",
-              "x1": 0,
-              "y1": 0,
-              "x2": "=box.w * 0.7",
+              "x1": 5,
+              "y1": 5,
+              "x2": "=box.w * 0.65",
               "y2": "=box.h",
               "colors": [
-                "=alpha(card.color ?? skin.primary, 0.22)",
+                "=alpha(card.color ?? skin.primary, 0.18)",
                 "#00000000"
               ]
             }
@@ -71,47 +71,47 @@
           "type": "group",
           "visible": "=card.active",
           "clip": {
-            "x": 1,
-            "y": 1,
-            "w": "=box.w - 2",
-            "h": "=box.h - 2",
-            "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)"
+            "x": 5,
+            "y": 5,
+            "w": "=box.w - 10",
+            "h": "=box.h - 10",
+            "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)"
           },
           "ops": [
             {
               "type": "rect",
-              "x": 1,
-              "y": 1,
-              "w": "=box.w - 2",
-              "h": "=box.h - 2",
-              "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
-              "stroke": "=alpha(card.color ?? skin.primary, 0.6)",
-              "width": 3,
+              "x": 5,
+              "y": 5,
+              "w": "=box.w - 10",
+              "h": "=box.h - 10",
+              "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+              "stroke": "=alpha(card.color ?? skin.primary, 0.35)",
+              "width": 2.2,
               "blur": 8
             }
           ]
         },
         {
           "type": "rect",
-          "x": 1,
-          "y": 1,
-          "w": "=box.w - 2",
-          "h": "=box.h - 2",
-          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
-          "stroke": "=card.active ? alpha(card.color ?? skin.primary, 0.85) : '#1f2636'",
-          "width": "=card.active ? 1.4 : 1.0"
+          "x": 5,
+          "y": 5,
+          "w": "=box.w - 10",
+          "h": "=box.h - 10",
+          "r": "=min(size.radius - 2, min(box.w, box.h) / 2 - 5)",
+          "stroke": "=card.active ? alpha(card.color ?? skin.primary, 0.72) : '#1f2636'",
+          "width": "=card.active ? 1.2 : 1.0"
         }
       ]
     },
     {
       "type": "box",
       "position": {
-        "left": 1,
-        "top": 1,
-        "right": 1,
-        "bottom": 1
+        "left": 5,
+        "top": 5,
+        "right": 5,
+        "bottom": 5
       },
-      "radius": "=size.radius",
+      "radius": "=size.radius - 2",
       "clip": true,
       "visible": "=card.active && (card.level ?? 0) > 0 && (card.level ?? 0) < 1",
       "child": {
@@ -126,12 +126,12 @@
     {
       "type": "box",
       "position": {
-        "left": 0,
-        "top": 0,
-        "right": 0,
-        "bottom": 0
+        "left": 5,
+        "top": 5,
+        "right": 5,
+        "bottom": 5
       },
-      "padding": [0, 14],
+      "padding": [0, 12],
       "child": {
         "type": "row",
         "fill": true,
@@ -140,16 +140,16 @@
         "children": [
           {
             "type": "box",
-            "width": "=size.disc",
-            "height": "=size.disc",
-            "radius": "=size.disc / 2",
+            "width": "=size.disc * 0.9",
+            "height": "=size.disc * 0.9",
+            "radius": "=size.disc * 0.45",
             "fill": "=card.active ? alpha(card.color ?? skin.primary, 0.22) : skin.box",
             "align": "center",
             "animate": 250,
             "child": {
               "type": "icon",
               "icon": "=card.icon",
-              "size": "=size.disc * 0.56",
+              "size": "=size.disc * 0.5",
               "color": "=card.active ? (card.color ?? skin.primary) : skin.inactive"
             }
           },

@@ -49,13 +49,13 @@
       },
       "shadows": [
         {
-          "color": "#d9934c75",
-          "blur": 10
+          "color": "#d9934c55",
+          "blur": 18
         },
         {
-          "color": "#d9934c3b",
-          "blur": 26,
-          "spread": 1
+          "color": "#d9934c2e",
+          "blur": 38,
+          "spread": 2
         }
       ]
     },
