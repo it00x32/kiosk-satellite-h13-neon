@@ -30,16 +30,32 @@
       "color": "#1f2636"
     },
     "on": {
-      "fill": "#111622",
+      "fill": {
+        "gradient": {
+          "type": "linear",
+          "begin": "top-left",
+          "end": "bottom-right",
+          "colors": [
+            "#102530",
+            "#0f1824",
+            "#0d131e"
+          ],
+          "stops": [0, 0.45, 1]
+        }
+      },
       "border": {
-        "width": 1.0,
-        "color": "#263147"
+        "width": 1.4,
+        "color": "#20a8c2"
       },
       "shadows": [
         {
-          "color": "#00000059",
-          "blur": 14,
-          "offset": [0, 4]
+          "color": "#20e4ff66",
+          "blur": 12
+        },
+        {
+          "color": "#20e4ff33",
+          "blur": 26,
+          "spread": 1
         }
       ]
     },

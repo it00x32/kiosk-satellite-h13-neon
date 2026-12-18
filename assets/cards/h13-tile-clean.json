@@ -2,6 +2,38 @@
   "type": "stack",
   "children": [
     {
+      "type": "box",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "fill": "#121621"
+    },
+    {
+      "type": "box",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "visible": "=card.active",
+      "fill": {
+        "gradient": {
+          "type": "linear",
+          "begin": "top-left",
+          "end": "bottom-right",
+          "colors": [
+            "=alpha(skin.primary, 0.2)",
+            "#00000000"
+          ],
+          "stops": [0, 0.65]
+        }
+      }
+    },
+    {
       "type": "progress",
       "position": {
         "left": 0,

@@ -17,7 +17,7 @@
   "controls": {
     "roundness": 0.5,
     "maxRadius": 28,
-    "rim": "#8f774999",
+    "rim": "#b8914f99",
     "rimWidth": 1
   },
   "material": {
@@ -36,21 +36,26 @@
           "begin": "top-left",
           "end": "bottom-right",
           "colors": [
-            "#30261d",
-            "#171720",
+            "#382b1e",
+            "#181720",
             "#101420"
           ],
           "stops": [0, 0.45, 1]
         }
       },
       "border": {
-        "width": 1.2,
-        "color": "#8f7749"
+        "width": 1.4,
+        "color": "#b8914f"
       },
       "shadows": [
         {
-          "color": "#d9934c42",
-          "blur": 18
+          "color": "#d9934c75",
+          "blur": 10
+        },
+        {
+          "color": "#d9934c3b",
+          "blur": 26,
+          "spread": 1
         }
       ]
     },

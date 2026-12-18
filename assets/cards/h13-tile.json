@@ -1,45 +1,127 @@
 {
   "type": "stack",
+  "shell": false,
+  "opacity": "=card.unavailable ? 0.45 : 1",
   "children": [
+    {
+      "type": "vector",
+      "position": {
+        "left": 0,
+        "top": 0,
+        "right": 0,
+        "bottom": 0
+      },
+      "ops": [
+        {
+          "type": "rect",
+          "visible": "=card.active",
+          "x": 1,
+          "y": 1,
+          "w": "=box.w - 2",
+          "h": "=box.h - 2",
+          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.45)",
+          "width": 3,
+          "blur": 14
+        },
+        {
+          "type": "rect",
+          "visible": "=card.active",
+          "x": 1,
+          "y": 1,
+          "w": "=box.w - 2",
+          "h": "=box.h - 2",
+          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "stroke": "=alpha(card.color ?? skin.primary, 0.85)",
+          "width": 1.8,
+          "blur": 6
+        },
+        {
+          "type": "rect",
+          "x": 1,
+          "y": 1,
+          "w": "=box.w - 2",
+          "h": "=box.h - 2",
+          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "fill": "#121621"
+        },
+        {
+          "type": "rect",
+          "visible": "=card.active",
+          "x": 1,
+          "y": 1,
+          "w": "=box.w - 2",
+          "h": "=box.h - 2",
+          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "fill": {
+            "gradient": {
+              "type": "linear",
+              "x1": 0,
+              "y1": 0,
+              "x2": "=box.w * 0.7",
+              "y2": "=box.h",
+              "colors": [
+                "=alpha(card.color ?? skin.primary, 0.22)",
+                "#00000000"
+              ]
+            }
+          }
+        },
+        {
+          "type": "group",
+          "visible": "=card.active",
+          "clip": {
+            "x": 1,
+            "y": 1,
+            "w": "=box.w - 2",
+            "h": "=box.h - 2",
+            "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)"
+          },
+          "ops": [
+            {
+              "type": "rect",
+              "x": 1,
+              "y": 1,
+              "w": "=box.w - 2",
+              "h": "=box.h - 2",
+              "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+              "stroke": "=alpha(card.color ?? skin.primary, 0.6)",
+              "width": 3,
+              "blur": 8
+            }
+          ]
+        },
+        {
+          "type": "rect",
+          "x": 1,
+          "y": 1,
+          "w": "=box.w - 2",
+          "h": "=box.h - 2",
+          "r": "=min(size.radius, min(box.w, box.h) / 2 - 1)",
+          "stroke": "=card.active ? alpha(card.color ?? skin.primary, 0.85) : '#1f2636'",
+          "width": "=card.active ? 1.4 : 1.0"
+        }
+      ]
+    },
     {
       "type": "box",
       "position": {
-        "left": 0,
-        "top": 0,
-        "right": 0,
-        "bottom": 0
+        "left": 1,
+        "top": 1,
+        "right": 1,
+        "bottom": 1
       },
       "radius": "=size.radius",
-      "fill": {
-        "gradient": {
-          "type": "linear",
-          "begin": "top-left",
-          "end": "bottom-right",
-          "colors": [
-            "=card.active ? alpha(card.color ?? skin.primary, 0.16) : '#00000000'",
-            "#00000000"
-          ],
-          "stops": [0, 0.65]
-        }
-      },
-      "border": "=card.active ? alpha(card.color ?? skin.primary, 0.65) : null",
-      "border_width": 1.2,
-      "animate": 250
-    },
-    {
-      "type": "progress",
-      "position": {
-        "left": 0,
-        "top": 0,
-        "right": 0,
-        "bottom": 0
-      },
+      "clip": true,
       "visible": "=card.active && (card.level ?? 0) > 0 && (card.level ?? 0) < 1",
-      "value": "=card.level ?? 0",
-      "color": "=alpha(card.color ?? skin.primary, 0.12)",
-      "track": "#00000000",
-      "radius": 0,
-      "animate": 300
+      "child": {
+        "type": "progress",
+        "value": "=card.level ?? 0",
+        "color": "=alpha(card.color ?? skin.primary, 0.14)",
+        "track": "#00000000",
+        "radius": 0,
+        "animate": 300
+      }
     },
     {
       "type": "box",
