@@ -10,10 +10,6 @@ No-code skin plugin for [Kiosk Satellite](https://github.com/jxlarrea/kiosk-sate
 
 Designed for smooth rendering on wall tablets (no blurred text shadows, no frosted-glass card blur, single soft outer shadow on active cards).
 
-## Included Cards
-
-- **Forecast Chart** (`Information → Forecast Chart`) – Current weather header (condition icon, condition text, location name, temperature, humidity) above a 3–7 day forecast with smooth high/low temperature curves, value labels, precipitation bars, and an optional weather-aware sky gradient background. Supports optional separate temperature and humidity sensors (e.g. a local outdoor station).
-
 ## Install from GitHub (recommended)
 
 1. Open **Plugin Manager** on your Kiosk Satellite device or in Remote Admin (port `2324`).

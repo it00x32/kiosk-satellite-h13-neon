@@ -3,15 +3,14 @@
   "apiVersion": 1,
   "id": "h13-neon",
   "name": "H13 Neon",
-  "version": "1.1.0",
+  "version": "1.0.4",
   "minAndroidSdk": 24,
   "minAppVersion": "2026.12.3",
-  "description": "Deep dark navy native dashboard skins inspired by H13 Neon (dynamic per-entity glow plus Cyan and Amber variants) and a Forecast Chart weather card with smooth high/low temperature curves and precipitation bars.",
+  "description": "Deep dark navy native dashboard skins inspired by H13 Neon: crisp thin active borders, subtle corner sheen, no blurry text, and smooth performance on wall tablets. Includes dynamic per-entity coloring plus full Cyan and Amber outer-glow variants.",
   "author": "H13",
   "license": "MIT",
   "capabilities": [
-    "dashboard.skin",
-    "dashboard.card"
+    "dashboard.skin"
   ],
   "settings": [],
   "dashboard": {
@@ -30,67 +29,6 @@
         "key": "h13-neon-amber",
         "name": "H13 Neon Amber",
         "skin": "skins/h13-neon-amber.json"
-      }
-    ],
-    "cards": [
-      {
-        "key": "forecast-chart",
-        "name": "Forecast Chart",
-        "description": "Current weather header with smooth high/low temperature curves and precipitation bars.",
-        "icon": "mdi:weather-partly-cloudy",
-        "group": "information",
-        "template": "cards/forecast-chart.json",
-        "size": {
-          "columns": 6,
-          "rows": 4
-        },
-        "settings": [
-          {
-            "key": "entity",
-            "type": "entity",
-            "name": "Weather",
-            "domains": [
-              "weather"
-            ]
-          },
-          {
-            "key": "name",
-            "type": "text",
-            "name": "Location name",
-            "placeholder": "From the weather entity"
-          },
-          {
-            "key": "temperature_entity",
-            "type": "entity",
-            "name": "Temperature sensor (optional)",
-            "domains": [
-              "sensor"
-            ]
-          },
-          {
-            "key": "humidity_entity",
-            "type": "entity",
-            "name": "Humidity sensor (optional)",
-            "domains": [
-              "sensor"
-            ]
-          },
-          {
-            "key": "days",
-            "type": "number",
-            "name": "Forecast days",
-            "min": 3,
-            "max": 7,
-            "step": 1,
-            "default": 7
-          },
-          {
-            "key": "sky_background",
-            "type": "switch",
-            "name": "Weather sky background",
-            "default": true
-          }
-        ]
       }
     ]
   }
