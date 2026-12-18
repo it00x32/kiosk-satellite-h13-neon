@@ -12,7 +12,9 @@
     "align": "=config.alignment ?? 'start'",
     "th": "=clamp(num(config.thickness ?? 1), 1, 8)",
     "sp": "=clamp(num(config.spacing ?? 8), 0, 64)",
-    "c": "=(config.color != null && config.color != '') ? (color(config.color) ?? skin.primary) : skin.primary"
+    "ls": "=config.line_style ?? 'solid'",
+    "c_style": "=ls == 'dashed' ? '#f5a642' : ls == 'dotted' ? '#b86bff' : '#20e4ff'",
+    "c": "=(config.color != null && config.color != '') ? (color(config.color) ?? c_style) : c_style"
   },
   "children": [
     {
